@@ -12321,14 +12321,14 @@
         {
           "flight_number": "WS 2072",
           "airline": "WestJet",
-          "aircraft": "Boeing 737",
+          "aircraft": "Boeing 737 MAX 8",
           "origin": "YYZ",
           "destination": "RTB",
           "country": "ca",
           "hour": 14,
           "minute": 30,
           "is_arrival": true,
-          "estimated_passengers": 127,
+          "estimated_passengers": 151,
           "source": "aerodatabox"
         },
         {
@@ -12685,7 +12685,7 @@
       ],
       "cruises": [],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-29T11:01Z"
+      "flights_fetched_at": "2026-11-29T18:42Z"
     },
     "2026-11-30": {
       "flights": [
@@ -13178,7 +13178,7 @@
         }
       ],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-29T11:01Z"
+      "flights_fetched_at": "2026-11-29T18:42Z"
     }
   },
   "meta": {
