@@ -12685,7 +12685,7 @@
       ],
       "cruises": [],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-29T18:42Z"
+      "flights_fetched_at": "2026-11-29T19:35Z"
     },
     "2026-11-30": {
       "flights": [
@@ -13178,7 +13178,7 @@
         }
       ],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-29T18:42Z"
+      "flights_fetched_at": "2026-11-29T19:35Z"
     }
   },
   "meta": {
