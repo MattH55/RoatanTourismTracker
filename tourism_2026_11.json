@@ -12963,6 +12963,19 @@
           "source": "aerodatabox"
         },
         {
+          "flight_number": "LN 60LJ",
+          "airline": "Libyan Airlines",
+          "aircraft": "Bombardier Learjet 60",
+          "origin": "RTB",
+          "destination": "TPA",
+          "country": "us",
+          "hour": 8,
+          "minute": 5,
+          "is_arrival": false,
+          "estimated_passengers": 85,
+          "source": "aerodatabox"
+        },
+        {
           "flight_number": "9N 2301",
           "airline": "Tropic Air",
           "aircraft": "Cessna 340",
@@ -13178,7 +13191,7 @@
         }
       ],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-30T11:01Z"
+      "flights_fetched_at": "2026-11-30T23:24Z"
     }
   },
   "meta": {
