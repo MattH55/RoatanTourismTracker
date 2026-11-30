@@ -13178,13 +13178,13 @@
         }
       ],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-29T21:18Z"
+      "flights_fetched_at": "2026-11-30T11:01Z"
     }
   },
   "meta": {
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-nov2026.html",
-    "cruise_checked": "2026-11-29"
+    "cruise_checked": "2026-11-30"
   }
 }
