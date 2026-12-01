@@ -546,7 +546,7 @@
         }
       ],
       "flight_source": "real",
-      "flights_fetched_at": "2026-11-30T23:24Z"
+      "flights_fetched_at": "2026-12-01T00:24Z"
     },
     "2026-12-02": {
       "flights": [
@@ -13397,6 +13397,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-dec2026.html",
-    "cruise_checked": "2026-11-30"
+    "cruise_checked": "2026-12-01"
   }
 }
