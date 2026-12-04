@@ -1249,23 +1249,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "Carnival Jubilee",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5374,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 02, 2027: At Sea",
-            "Feb 01, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 04, 2027: Cozumel",
-            "Feb 05, 2027: At Sea",
-            "Feb 06, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Enchantment Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -1281,24 +1264,6 @@
             "Feb 04, 2027: Cozumel",
             "Feb 05, 2027: At Sea",
             "Feb 06, 2027: Tampa"
-          ]
-        },
-        {
-          "ship_name": "Norwegian Breakaway",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3903,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 02, 2027: Belize City",
-            "Feb 01, 2027: New York"
-          ],
-          "next_ports": [
-            "Feb 04, 2027: Jamaica",
-            "Feb 05, 2027: Grand Cayman",
-            "Feb 07, 2027: At Sea",
-            "Feb 08, 2027: New York"
           ]
         },
         {
@@ -1739,23 +1704,6 @@
           "arrival_hour": 8,
           "departure_hour": 17,
           "estimated_passengers": 5878,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 03, 2027: At Sea",
-            "Feb 02, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 05, 2027: Cozumel",
-            "Feb 06, 2027: At Sea",
-            "Feb 07, 2027: Galveston"
-          ]
-        },
-        {
-          "ship_name": "Symphony Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5518,
           "is_arrival": true,
           "previous_ports": [
             "Feb 03, 2027: At Sea",
@@ -3343,24 +3291,6 @@
             "Feb 12, 2027: At Sea",
             "Feb 13, 2027: New York"
           ]
-        },
-        {
-          "ship_name": "Radiance Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2100,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 07, 2027: Grand Cayman",
-            "Feb 06, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 09, 2027: Jamaica",
-            "Feb 10, 2027: Cozumel",
-            "Feb 12, 2027: At Sea",
-            "Feb 13, 2027: Galveston"
-          ]
         }
       ]
     },
@@ -3749,25 +3679,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "Carnival Dream",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3646,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 08, 2027: Belize City",
-            "Feb 07, 2027: Cozumel",
-            "Feb 06, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 10, 2027: Grand Cayman",
-            "Feb 11, 2027: Jamaica",
-            "Feb 12, 2027: At Sea",
-            "Feb 13, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Icon Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -3800,24 +3711,6 @@
             "Feb 11, 2027: Jamaica",
             "Feb 12, 2027: Cozumel",
             "Feb 13, 2027: At Sea"
-          ]
-        },
-        {
-          "ship_name": "Norwegian Viva",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3100,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 08, 2027: Belize City",
-            "Feb 07, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 10, 2027: Jamaica",
-            "Feb 11, 2027: Grand Cayman",
-            "Feb 13, 2027: At Sea",
-            "Feb 14, 2027: Galveston"
           ]
         }
       ]
@@ -4206,24 +4099,6 @@
         }
       ],
       "cruises": [
-        {
-          "ship_name": "Carnival Liberty",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2974,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 09, 2027: At Sea",
-            "Feb 08, 2027: Galveston",
-            "Feb 07, 2027: Cozumel"
-          ],
-          "next_ports": [
-            "Feb 11, 2027: Cozumel",
-            "Feb 12, 2027: At Sea",
-            "Feb 13, 2027: Galveston"
-          ]
-        },
         {
           "ship_name": "Enchantment Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
@@ -4647,23 +4522,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "MSC Seascape",
-          "cruise_line": "MSC Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5878,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 10, 2027: At Sea",
-            "Feb 09, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 12, 2027: Cozumel",
-            "Feb 13, 2027: At Sea",
-            "Feb 14, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Sun Princess",
           "cruise_line": "Princess Cruises",
           "arrival_hour": 8,
@@ -4679,23 +4537,6 @@
             "Feb 13, 2027: Grand Cayman",
             "Feb 15, 2027: At Sea",
             "Feb 16, 2027: Galveston"
-          ]
-        },
-        {
-          "ship_name": "Symphony Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5518,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 10, 2027: At Sea",
-            "Feb 09, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 12, 2027: Cozumel",
-            "Feb 13, 2027: At Sea",
-            "Feb 14, 2027: Galveston"
           ]
         }
       ]
@@ -6258,14 +6099,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "Carnival Paradise",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2124,
-          "is_arrival": true
-        },
-        {
           "ship_name": "MSC World America",
           "cruise_line": "MSC Cruises",
           "arrival_hour": 8,
@@ -6281,24 +6114,6 @@
             "Feb 17, 2027: Miami",
             "Feb 18, 2027: San Juan",
             "Feb 19, 2027: At Sea"
-          ]
-        },
-        {
-          "ship_name": "Norwegian Luna",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3570,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 14, 2027: Grand Cayman",
-            "Feb 13, 2027: New York"
-          ],
-          "next_ports": [
-            "Feb 16, 2027: Jamaica",
-            "Feb 17, 2027: Cozumel",
-            "Feb 19, 2027: At Sea",
-            "Feb 20, 2027: New York"
           ]
         }
       ]
@@ -6687,24 +6502,6 @@
         }
       ],
       "cruises": [
-        {
-          "ship_name": "Norwegian Viva",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3100,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 15, 2027: Belize City",
-            "Feb 14, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 17, 2027: Jamaica",
-            "Feb 18, 2027: Grand Cayman",
-            "Feb 20, 2027: At Sea",
-            "Feb 21, 2027: Galveston"
-          ]
-        },
         {
           "ship_name": "Star Princess",
           "cruise_line": "Princess Cruises",
@@ -7127,24 +6924,6 @@
           ]
         },
         {
-          "ship_name": "Carnival Legend",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2134,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 16, 2027: Grand Cayman",
-            "Feb 15, 2027: Jamaica",
-            "Feb 14, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 18, 2027: Cozumel",
-            "Feb 20, 2027: At Sea",
-            "Feb 21, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Norwegian Breakaway",
           "cruise_line": "Norwegian Cruise Line",
           "arrival_hour": 8,
@@ -7161,14 +6940,6 @@
             "Feb 21, 2027: At Sea",
             "Feb 22, 2027: New York"
           ]
-        },
-        {
-          "ship_name": "Norwegian Epic",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 4070,
-          "is_arrival": true
         },
         {
           "ship_name": "Radiance Of The Seas",
@@ -8051,24 +7822,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "Carnival Miracle",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2134,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 18, 2027: Jamaica",
-            "Feb 17, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 20, 2027: Grand Cayman",
-            "Feb 21, 2027: Cozumel",
-            "Feb 23, 2027: At Sea",
-            "Feb 24, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Celebrity Summit",
           "cruise_line": "Celebrity Cruises",
           "arrival_hour": 8,
@@ -8084,24 +7837,6 @@
             "Feb 21, 2027: Belize City",
             "Feb 23, 2027: At Sea",
             "Feb 24, 2027: Galveston"
-          ]
-        },
-        {
-          "ship_name": "Rotterdam",
-          "cruise_line": "Holland America Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 2668,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 18, 2027: Cozumel",
-            "Feb 17, 2027: Fort Lauderdale"
-          ],
-          "next_ports": [
-            "Feb 20, 2027: Jamaica",
-            "Feb 21, 2027: Grand Cayman",
-            "Feb 22, 2027: Belize City",
-            "Feb 23, 2027: At Sea"
           ]
         }
       ]
@@ -8503,23 +8238,6 @@
           ],
           "next_ports": [
             "Feb 21, 2027: Jamaica",
-            "Feb 24, 2027: At Sea",
-            "Feb 25, 2027: Miami"
-          ]
-        },
-        {
-          "ship_name": "Seven Seas Grandeur",
-          "cruise_line": "Regent Seven Seas Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 746,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 19, 2027: Jamaica",
-            "Feb 18, 2027: Miami"
-          ],
-          "next_ports": [
-            "Feb 21, 2027: Grand Cayman",
             "Feb 24, 2027: At Sea",
             "Feb 25, 2027: Miami"
           ]
@@ -9737,41 +9455,6 @@
           ]
         },
         {
-          "ship_name": "Icon Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5610,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 22, 2027: At Sea",
-            "Feb 21, 2027: Miami"
-          ],
-          "next_ports": [
-            "Feb 24, 2027: Cozumel",
-            "Feb 25, 2027: At Sea",
-            "Feb 26, 2027: Miami"
-          ]
-        },
-        {
-          "ship_name": "Norwegian Viva",
-          "cruise_line": "Norwegian Cruise Line",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3100,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 22, 2027: Belize City",
-            "Feb 21, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 24, 2027: Jamaica",
-            "Feb 25, 2027: Grand Cayman",
-            "Feb 27, 2027: At Sea",
-            "Feb 28, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Radiance Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -10245,23 +9928,6 @@
             "Feb 26, 2027: Grand Cayman",
             "Feb 28, 2027: At Sea",
             "Mar 01, 2027: Galveston"
-          ]
-        },
-        {
-          "ship_name": "Symphony Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 5518,
-          "is_arrival": true,
-          "previous_ports": [
-            "Feb 23, 2027: At Sea",
-            "Feb 22, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Feb 25, 2027: Cozumel",
-            "Feb 26, 2027: At Sea",
-            "Feb 27, 2027: Galveston"
           ]
         }
       ]
