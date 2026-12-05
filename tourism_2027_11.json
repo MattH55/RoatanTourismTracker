@@ -4108,24 +4108,6 @@
           ]
         },
         {
-          "ship_name": "Mariner Of The Seas",
-          "cruise_line": "Royal Caribbean Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3114,
-          "is_arrival": true,
-          "previous_ports": [
-            "Nov 09, 2027: Grand Cayman",
-            "Nov 08, 2027: Jamaica",
-            "Nov 07, 2027: Galveston"
-          ],
-          "next_ports": [
-            "Nov 11, 2027: Belize City",
-            "Nov 13, 2027: At Sea",
-            "Nov 14, 2027: Galveston"
-          ]
-        },
-        {
           "ship_name": "Norwegian Getaway",
           "cruise_line": "Norwegian Cruise Line",
           "arrival_hour": 8,
@@ -12535,6 +12517,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-nov2027.html",
-    "cruise_checked": "2026-12-04"
+    "cruise_checked": "2026-12-05"
   }
 }

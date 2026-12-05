@@ -7085,6 +7085,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Sunshine",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3002,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Hero Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -11458,7 +11466,16 @@
           "estimated_passengers": 19
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Carnival Sunshine",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3002,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-09-30": {
       "flights": [
@@ -11850,6 +11867,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-sep2028.html",
-    "cruise_checked": "2026-12-04"
+    "cruise_checked": "2026-12-05"
   }
 }

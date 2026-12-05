@@ -1249,6 +1249,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Jubilee",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5374,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Enchantment Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -1265,6 +1273,14 @@
             "Feb 05, 2027: At Sea",
             "Feb 06, 2027: Tampa"
           ]
+        },
+        {
+          "ship_name": "Norwegian Breakaway",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3903,
+          "is_arrival": true
         },
         {
           "ship_name": "Norwegian Epic",
@@ -1714,6 +1730,14 @@
             "Feb 06, 2027: At Sea",
             "Feb 07, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Symphony Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5518,
+          "is_arrival": true
         }
       ]
     },
@@ -3291,6 +3315,14 @@
             "Feb 12, 2027: At Sea",
             "Feb 13, 2027: New York"
           ]
+        },
+        {
+          "ship_name": "Radiance Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2100,
+          "is_arrival": true
         }
       ]
     },
@@ -3679,6 +3711,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Dream",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3646,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Icon Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -3712,6 +3752,14 @@
             "Feb 12, 2027: Cozumel",
             "Feb 13, 2027: At Sea"
           ]
+        },
+        {
+          "ship_name": "Norwegian Viva",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3100,
+          "is_arrival": true
         }
       ]
     },
@@ -4099,6 +4147,14 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "Carnival Liberty",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2974,
+          "is_arrival": true
+        },
         {
           "ship_name": "Enchantment Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
@@ -4522,6 +4578,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "MSC Seascape",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5878,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Sun Princess",
           "cruise_line": "Princess Cruises",
           "arrival_hour": 8,
@@ -4538,6 +4602,14 @@
             "Feb 15, 2027: At Sea",
             "Feb 16, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Symphony Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5518,
+          "is_arrival": true
         }
       ]
     },
@@ -6099,6 +6171,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Paradise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2124,
+          "is_arrival": true
+        },
+        {
           "ship_name": "MSC World America",
           "cruise_line": "MSC Cruises",
           "arrival_hour": 8,
@@ -6115,6 +6195,14 @@
             "Feb 18, 2027: San Juan",
             "Feb 19, 2027: At Sea"
           ]
+        },
+        {
+          "ship_name": "Norwegian Luna",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3570,
+          "is_arrival": true
         }
       ]
     },
@@ -6502,6 +6590,14 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "Norwegian Viva",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3100,
+          "is_arrival": true
+        },
         {
           "ship_name": "Star Princess",
           "cruise_line": "Princess Cruises",
@@ -6924,6 +7020,14 @@
           ]
         },
         {
+          "ship_name": "Carnival Legend",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2134,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Norwegian Breakaway",
           "cruise_line": "Norwegian Cruise Line",
           "arrival_hour": 8,
@@ -6940,6 +7044,14 @@
             "Feb 21, 2027: At Sea",
             "Feb 22, 2027: New York"
           ]
+        },
+        {
+          "ship_name": "Norwegian Epic",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 4070,
+          "is_arrival": true
         },
         {
           "ship_name": "Radiance Of The Seas",
@@ -7822,6 +7934,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Miracle",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2134,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Celebrity Summit",
           "cruise_line": "Celebrity Cruises",
           "arrival_hour": 8,
@@ -7838,6 +7958,14 @@
             "Feb 23, 2027: At Sea",
             "Feb 24, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Rotterdam",
+          "cruise_line": "Holland America Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2668,
+          "is_arrival": true
         }
       ]
     },
@@ -8241,6 +8369,14 @@
             "Feb 24, 2027: At Sea",
             "Feb 25, 2027: Miami"
           ]
+        },
+        {
+          "ship_name": "Seven Seas Grandeur",
+          "cruise_line": "Regent Seven Seas Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 746,
+          "is_arrival": true
         }
       ]
     },
@@ -9455,6 +9591,22 @@
           ]
         },
         {
+          "ship_name": "Icon Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5610,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Norwegian Viva",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3100,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Radiance Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -9929,6 +10081,14 @@
             "Feb 28, 2027: At Sea",
             "Mar 01, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Symphony Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5518,
+          "is_arrival": true
         }
       ]
     },
@@ -11546,6 +11706,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-feb2027.html",
-    "cruise_checked": "2026-12-04"
+    "cruise_checked": "2026-12-05"
   }
 }
