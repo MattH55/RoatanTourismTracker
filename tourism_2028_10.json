@@ -4347,6 +4347,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Paradise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2124,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Carnival Tropicale",
           "cruise_line": "Carnival Cruises",
           "arrival_hour": 8,
@@ -9868,6 +9876,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Paradise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2124,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Carnival Tropicale",
           "cruise_line": "Carnival Cruises",
           "arrival_hour": 8,
@@ -12236,6 +12252,14 @@
           "departure_hour": 17,
           "estimated_passengers": 3974,
           "is_arrival": true
+        },
+        {
+          "ship_name": "Carnival Valor",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2968,
+          "is_arrival": true
         }
       ]
     }
@@ -12244,6 +12268,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-oct2028.html",
-    "cruise_checked": "2026-12-05"
+    "cruise_checked": "2026-12-06"
   }
 }
