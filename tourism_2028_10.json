@@ -1589,6 +1589,14 @@
           "is_arrival": true
         },
         {
+          "ship_name": "Carnival Sunrise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2984,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Icon Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -7099,6 +7107,14 @@
           "arrival_hour": 8,
           "departure_hour": 17,
           "estimated_passengers": 4126,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Carnival Sunrise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2984,
           "is_arrival": true
         },
         {

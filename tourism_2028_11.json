@@ -11746,6 +11746,14 @@
           "departure_hour": 17,
           "estimated_passengers": 5374,
           "is_arrival": true
+        },
+        {
+          "ship_name": "Carnival Sunrise",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2984,
+          "is_arrival": true
         }
       ]
     }
