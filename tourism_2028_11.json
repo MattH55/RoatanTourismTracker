@@ -5477,14 +5477,6 @@
       ],
       "cruises": [
         {
-          "ship_name": "Carnival Horizon",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3974,
-          "is_arrival": true
-        },
-        {
           "ship_name": "Star Princess",
           "cruise_line": "Princess Cruises",
           "arrival_hour": 8,
@@ -10942,16 +10934,7 @@
           "estimated_passengers": 22
         }
       ],
-      "cruises": [
-        {
-          "ship_name": "Carnival Horizon",
-          "cruise_line": "Carnival Cruises",
-          "arrival_hour": 8,
-          "departure_hour": 17,
-          "estimated_passengers": 3974,
-          "is_arrival": true
-        }
-      ]
+      "cruises": []
     },
     "2028-11-29": {
       "flights": [
