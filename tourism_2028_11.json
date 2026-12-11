@@ -2351,7 +2351,16 @@
           "estimated_passengers": 30
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "MSC World America",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5252,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-11-07": {
       "flights": [
@@ -7812,7 +7821,16 @@
           "estimated_passengers": 26
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "MSC World America",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5252,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-11-21": {
       "flights": [
