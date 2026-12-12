@@ -1,0 +1,18 @@
+{
+  "name": "roatan-wa-poster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Posts the Roatan Tourism Tracker's tomorrow update to the WhatsApp Channel with Baileys",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "link": "node post.mjs link",
+    "send": "node post.mjs send",
+    "dry-run": "node post.mjs send --dry-run --force"
+  },
+  "dependencies": {
+    "baileys": "7.2.1",
+    "pino": "10.4.0",
+    "qrcode-terminal": "0.12.0"
+  }
+}
