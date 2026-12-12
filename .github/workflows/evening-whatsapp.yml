@@ -1,23 +1,24 @@
 name: Evening WhatsApp Post
 
-# Posts tomorrow's cruise update to the WhatsApp Channel in the evening (Roatan time).
-# GitHub often runs scheduled jobs hours late, so there are three attempts; the script
-# posts once per evening and refuses to post outside 15:00-23:59 Roatan time.
-# For reliable timing, trigger it externally instead (see README note / cron-job.org).
+# Posts tomorrow's cruise update (manana.txt) to the WhatsApp Channel with Baileys — no Whapi.
+# The WhatsApp login lives in wa-auth.tar.gz.enc, encrypted with the WA_AUTH_KEY secret,
+# and is saved back after each run because WhatsApp rotates keys.
+# GitHub often runs scheduled jobs late, so there are three attempts; the script posts
+# once per day and refuses a manana.txt that is not for tomorrow.
 on:
   schedule:
-    - cron: '13 23 * * *'   # 5:13pm Roatan
-    - cron: '43 0 * * *'    # 6:43pm Roatan
+    - cron: '13 0 * * *'    # 6:13pm Roatan
+    - cron: '43 1 * * *'    # 7:43pm Roatan
     - cron: '13 3 * * *'    # 9:13pm Roatan
   workflow_dispatch:
     inputs:
       force:
-        description: 'Post now even outside the evening window / if already posted'
+        description: 'Post even if already posted today'
         type: boolean
         default: false
 
 permissions:
-  contents: write   # commit whatsapp_last_posted.txt
+  contents: write   # save whatsapp_last_posted.txt and the refreshed login
 
 concurrency:
   group: whatsapp-post
@@ -26,31 +27,54 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.11'
+          node-version: '20'
+
+      - name: Install poster
+        working-directory: wa-poster
+        run: npm ci --no-audit --no-fund
+
+      - name: Unlock WhatsApp login
+        env:
+          WA_AUTH_KEY: ${{ secrets.WA_AUTH_KEY }}
+        run: |
+          test -n "$WA_AUTH_KEY" || { echo "WA_AUTH_KEY secret is missing"; exit 1; }
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass env:WA_AUTH_KEY \
+            -in wa-auth.tar.gz.enc | tar -xz -C wa-poster
 
       - name: Post tomorrow's update
-        run: python post_whatsapp.py
+        working-directory: wa-poster
+        run: node post.mjs send ${{ inputs.force && '--force' || '' }}
         env:
-          WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
           WHATSAPP_CHANNEL_ID: ${{ secrets.WHATSAPP_CHANNEL_ID }}
-          FORCE_POST: ${{ inputs.force && '1' || '' }}
+          MARKER: ../whatsapp_last_posted.txt
 
-      - name: Record what was posted
+      - name: Save refreshed login and marker
+        if: always()
+        env:
+          WA_AUTH_KEY: ${{ secrets.WA_AUTH_KEY }}
         run: |
+          if [ -d wa-poster/auth ]; then
+            new=$(cd wa-poster && find auth -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum | cut -c1-64)
+            old=$(cat wa-auth.sha256 2>/dev/null || true)
+            if [ "$new" != "$old" ]; then
+              tar -cz -C wa-poster auth | openssl enc -aes-256-cbc -salt -pbkdf2 -iter 200000 \
+                -pass env:WA_AUTH_KEY -out wa-auth.tar.gz.enc
+              echo "$new" > wa-auth.sha256
+            fi
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          git add whatsapp_last_posted.txt 2>/dev/null || true
+          git add whatsapp_last_posted.txt wa-auth.tar.gz.enc wa-auth.sha256 2>/dev/null || true
           if git diff --cached --quiet; then
-            echo "Nothing to record"
+            echo "Nothing to save"
           else
-            git commit -m "WhatsApp post for $(cat whatsapp_last_posted.txt)"
+            git commit -m "WhatsApp post for $(cat whatsapp_last_posted.txt 2>/dev/null)"
             git pull --rebase origin "$GITHUB_REF_NAME"
             git push origin "HEAD:$GITHUB_REF_NAME"
           fi
