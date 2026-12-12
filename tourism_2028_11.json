@@ -8618,6 +8618,14 @@
           "is_arrival": true
         },
         {
+          "ship_name": "Norwegian Bella",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3921,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Seven Seas Prestige",
           "cruise_line": "Regent Seven Seas Cruises",
           "arrival_hour": 8,
@@ -11788,6 +11796,6 @@
     "flight_source": "modelled",
     "cruise_source": "scraped",
     "cruise_source_url": "https://www.cruisetimetables.com/roatanhondurasschedule-nov2028.html",
-    "cruise_checked": "2026-12-11"
+    "cruise_checked": "2026-12-12"
   }
 }
