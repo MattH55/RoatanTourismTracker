@@ -436,6 +436,14 @@
             "Apr 03, 2027: At Sea",
             "Apr 04, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Symphony Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5518,
+          "is_arrival": true
         }
       ]
     },
@@ -1207,7 +1215,16 @@
           "estimated_passengers": 23
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Mein Schiff 1",
+          "cruise_line": "TUI Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2894,
+          "is_arrival": true
+        }
+      ]
     },
     "2027-04-04": {
       "flights": [
@@ -2879,6 +2896,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Liberty",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2974,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Celebrity Silhouette",
           "cruise_line": "Celebrity Cruises",
           "arrival_hour": 8,
@@ -2895,6 +2920,14 @@
             "Apr 11, 2027: At Sea",
             "Apr 12, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Enchantment Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 1950,
+          "is_arrival": true
         }
       ]
     },
@@ -3282,6 +3315,14 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "MSC Seascape",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5878,
+          "is_arrival": true
+        },
         {
           "ship_name": "Symphony Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
@@ -5649,6 +5690,22 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Jubilee",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5374,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Enchantment Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 1950,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Star Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -6054,6 +6111,22 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "Carnival Venezia",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 4090,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "MSC Seascape",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5878,
+          "is_arrival": true
+        },
         {
           "ship_name": "Symphony Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
@@ -8056,6 +8129,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Dream",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3646,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Icon Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -8476,6 +8557,14 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "Carnival Firenze",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 4126,
+          "is_arrival": true
+        },
         {
           "ship_name": "Carnival Liberty",
           "cruise_line": "Carnival Cruises",
@@ -10878,6 +10967,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Norwegian Viva",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3100,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Radiance Of The Seas",
           "cruise_line": "Royal Caribbean Cruises",
           "arrival_hour": 8,
@@ -11314,6 +11411,14 @@
             "Apr 30, 2027: At Sea",
             "May 01, 2027: Galveston"
           ]
+        },
+        {
+          "ship_name": "Symphony Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5518,
+          "is_arrival": true
         }
       ]
     },
@@ -11702,6 +11807,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Firenze",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 4126,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Carnival Venezia",
           "cruise_line": "Carnival Cruises",
           "arrival_hour": 8,
@@ -11718,6 +11831,22 @@
             "May 03, 2027: Galveston",
             "Apr 30, 2027: Grand Cayman"
           ]
+        },
+        {
+          "ship_name": "MSC Seascape",
+          "cruise_line": "MSC Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5878,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Star Of The Seas",
+          "cruise_line": "Royal Caribbean Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 5610,
+          "is_arrival": true
         }
       ]
     },
