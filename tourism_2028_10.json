@@ -6313,7 +6313,16 @@
           "estimated_passengers": 14
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Norwegian Jade",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2352,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-10-17": {
       "flights": [
@@ -9094,6 +9103,14 @@
             "Oct 26, 2028: San Juan",
             "Oct 27, 2028: At Sea"
           ]
+        },
+        {
+          "ship_name": "Norwegian Jade",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2352,
+          "is_arrival": true
         }
       ]
     },
@@ -11866,6 +11883,14 @@
           "departure_hour": 17,
           "estimated_passengers": 5610,
           "is_arrival": true
+        },
+        {
+          "ship_name": "Norwegian Aura",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3835,
+          "is_arrival": true
         }
       ]
     },
@@ -12259,6 +12284,14 @@
           "arrival_hour": 8,
           "departure_hour": 17,
           "estimated_passengers": 2968,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Norwegian Jade",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 2352,
           "is_arrival": true
         }
       ]
