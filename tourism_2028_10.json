@@ -12293,6 +12293,14 @@
           "departure_hour": 17,
           "estimated_passengers": 2352,
           "is_arrival": true
+        },
+        {
+          "ship_name": "Norwegian Prima",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3099,
+          "is_arrival": true
         }
       ]
     }

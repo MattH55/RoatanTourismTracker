@@ -2753,7 +2753,16 @@
           "estimated_passengers": 15
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Norwegian Prima",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3099,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-11-08": {
       "flights": [
@@ -5511,6 +5520,14 @@
           "is_arrival": true
         },
         {
+          "ship_name": "Norwegian Prima",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3099,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Star Princess",
           "cruise_line": "Princess Cruises",
           "arrival_hour": 8,
@@ -8240,7 +8257,16 @@
           "estimated_passengers": 29
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Norwegian Prima",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3099,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-11-22": {
       "flights": [
@@ -11019,7 +11045,16 @@
           "estimated_passengers": 22
         }
       ],
-      "cruises": []
+      "cruises": [
+        {
+          "ship_name": "Norwegian Prima",
+          "cruise_line": "Norwegian Cruise Line",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3099,
+          "is_arrival": true
+        }
+      ]
     },
     "2028-11-29": {
       "flights": [
