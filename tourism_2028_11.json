@@ -11457,6 +11457,14 @@
           "is_arrival": true
         },
         {
+          "ship_name": "Explora V",
+          "cruise_line": "Explora Journeys",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 922,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Norwegian Breakaway",
           "cruise_line": "Norwegian Cruise Line",
           "arrival_hour": 8,
