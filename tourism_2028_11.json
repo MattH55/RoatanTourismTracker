@@ -5512,6 +5512,14 @@
       ],
       "cruises": [
         {
+          "ship_name": "Carnival Horizon",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3974,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Norwegian Jade",
           "cruise_line": "Norwegian Cruise Line",
           "arrival_hour": 8,
@@ -11054,6 +11062,14 @@
         }
       ],
       "cruises": [
+        {
+          "ship_name": "Carnival Horizon",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3974,
+          "is_arrival": true
+        },
         {
           "ship_name": "Norwegian Prima",
           "cruise_line": "Norwegian Cruise Line",

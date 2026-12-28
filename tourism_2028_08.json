@@ -3157,6 +3157,14 @@
           "is_arrival": true
         },
         {
+          "ship_name": "Carnival Horizon",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3974,
+          "is_arrival": true
+        },
+        {
           "ship_name": "Margaritaville At Sea Beachcomber",
           "cruise_line": "Margaritaville At Sea",
           "arrival_hour": 8,
@@ -8692,6 +8700,14 @@
           "arrival_hour": 8,
           "departure_hour": 17,
           "estimated_passengers": 2188,
+          "is_arrival": true
+        },
+        {
+          "ship_name": "Carnival Horizon",
+          "cruise_line": "Carnival Cruises",
+          "arrival_hour": 8,
+          "departure_hour": 17,
+          "estimated_passengers": 3974,
           "is_arrival": true
         },
         {
